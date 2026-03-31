@@ -1,0 +1,17 @@
+.btn-primary {
+  display: inline-block;
+  background-color: yellow;
+  color: blue;
+  padding: 16px 36px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid blue;
+}
+
+.btn-primary:hover {
+  background-color: blue;
+  color: yellow;
+  border-color: yellow;
+}
